@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game TTT</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/js-confetti@latest/dist/js-confetti.browser.js" ></script>
+</head>
+<body>
+    <center>
+   <h1>Tic Tac Toe Game</h1>
+   <div class="game-container">
+        <div class="board" id="board">
+            <div onclick="playerclick(this)" class="cell" data-index="0"></div>
+            <div onclick="playerclick(this)" class="cell" data-index="1"></div>
+            <div onclick="playerclick(this)" class="cell" data-index="2"></div>
+            <div onclick="playerclick(this)" class="cell" data-index="3"></div>
+            <div onclick="playerclick(this)" class="cell" data-index="4"></div>
+            <div onclick="playerclick(this)" class="cell" data-index="5"></div>
+            <div onclick="playerclick(this)" class="cell" data-index="6"></div>
+            <div onclick="playerclick(this)" class="cell" data-index="7"></div>
+            <div onclick="playerclick(this)" class="cell" data-index="8"></div>
+        </div>
+       
+    </div> 
+    <h1 id="winner"></h1><br>
+     <button id="resetButton" onclick="resetGame()">Reset Game</button>
+</center>
+</body>
+</html>
